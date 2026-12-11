@@ -1,2 +1,39 @@
-# issue-reporter
-A web-based issue reporting and management dashboard
+# Issue Reporter – Issue Management Dashboard
+
+A responsive web application for reporting, tracking, and managing issues through an interactive dashboard.
+
+## 🌐 Live Demo
+[View Issue Reporter](https://pavanidev772.github.io/issue-reporter/)
+
+## 🚀 Features
+- Report new issues with titles and descriptions.
+- Categorize issues by type.
+- Set issue priority: Low, Medium, or High.
+- Record issue locations.
+- Track issue status: Pending, In Progress, and Resolved.
+- View dashboard statistics.
+- Interactive map using Leaflet.
+- Save issue records using browser Local Storage.
+
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- Leaflet.js
+- OpenStreetMap
+- Local Storage
+
+## 💻 Run Locally
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser.
+
+For browser location features, use a local development server such as VS Code Live Server.
+
+## 📌 Project Purpose
+This project demonstrates frontend web development skills, JavaScript functionality, data handling, and interactive dashboard design.
+
+## 👩‍💻 Developer
+**Pavani**
+
+[GitHub Profile](https://github.com/pavanidev772)
