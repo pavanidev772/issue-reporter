@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Issue Reporter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet Map Library -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+</head>
+
+<body>
+
+    <header>
+        <h1>Issue Reporter</h1>
+        <p>Report, track and manage issues easily</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Issue Reporting Form -->
+        <section class="form-card">
+
+            <h2>Report a New Issue</h2>
+
+            <form id="issueForm">
+
+                <label for="title">Issue Title</label>
+                <input type="text" id="title"
+                    placeholder="Enter issue title" required>
+
+                <label for="description">Description</label>
+                <textarea id="description"
+                    placeholder="Describe your issue" required></textarea>
+
+                <label for="category">Category</label>
+                <select id="category">
+                    <option>Technical</option>
+                    <option>Infrastructure</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <label for="location">Location</label>
+                <input type="text" id="location"
+                    placeholder="Enter issue location" required>
+
+                <button type="button" id="getLocation">
+                    Use My Current Location
+                </button>
+
+                <p id="locationStatus"></p>
+
+                <button type="submit" class="submit-btn">
+                    Submit Issue
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Issue Dashboard -->
+        <section class="issues-card">
+
+            <h2>Issue Dashboard</h2>
+
+            <div class="stats">
+
+                <div class="stat-box">
+                    <h3 id="totalCount">0</h3>
+                    <p>Total Issues</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3 id="pendingCount">0</h3>
+                    <p>Pending</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3 id="progressCount">0</h3>
+                    <p>In Progress</p>
+                </div>
+
+                <div class="stat-box">
+                    <h3 id="resolvedCount">0</h3>
+                    <p>Resolved</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Map -->
+        <section class="map-card">
+
+            <h2>Issue Locations</h2>
+
+            <div id="map"></div>
+
+        </section>
+
+        <!-- Reported Issues -->
+        <section class="issues-card">
+
+            <h2>Reported Issues</h2>
+
+            <div id="issuesList">
+                <p class="empty">No issues reported yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
