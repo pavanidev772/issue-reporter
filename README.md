@@ -5,6 +5,14 @@ A responsive web application for reporting, tracking, and managing issues throug
 ## 🌐 Live Demo
 [View Issue Reporter](https://pavanidev772.github.io/issue-reporter/)
 
+## 📸 Project Screenshots
+
+### Dashboard
+![Issue Reporter Dashboard](issue-reporter-dashboard.png)
+
+### Reported Issues
+![Reported Issues](issue-reporter-issues.png)
+
 ## 🚀 Features
 - Report new issues with titles and descriptions.
 - Categorize issues by type.
