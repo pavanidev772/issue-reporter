@@ -39,9 +39,19 @@ A responsive web application for reporting, tracking, and managing issues throug
 For browser location features, use a local development server such as VS Code Live Server.
 
 ## 📌 Project Purpose
+
 This project demonstrates frontend web development skills, JavaScript functionality, data handling, and interactive dashboard design.
 
+## ✅ Testing
+
+The following functionality has been tested:
+- Successfully submitted new issues.
+- Updated issue statuses.
+- Verified dashboard statistics.
+- Confirmed issue records persist after browser refresh using Local Storage.
+
 ## 👩‍💻 Developer
+
 **Pavani**
 
 [GitHub Profile](https://github.com/pavanidev772)
