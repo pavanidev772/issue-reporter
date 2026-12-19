@@ -1,11 +1,24 @@
-# Issue Reporter – Issue Management Dashboard
+# Issue Reporter – Interactive Issue Management Dashboard
 
-A responsive web application for reporting, tracking, and managing issues through an interactive dashboard.
+A responsive web application that helps users report, monitor, and manage issues through an interactive dashboard with location-based mapping.
 
 ## 🌐 Live Demo
-[View Issue Reporter](https://pavanidev772.github.io/issue-reporter/)
 
-## 📸 Project Screenshots
+[Launch Issue Reporter](https://pavanidev772.github.io/issue-reporter/)
+
+## ✨ Key Features
+
+- Create and submit issue reports with titles and descriptions.
+- Organize issues by category.
+- Assign Low, Medium, or High priority levels.
+- Record issue locations.
+- Track statuses: Pending, In Progress, and Resolved.
+- View dashboard statistics and issue summaries.
+- Explore issue locations using an interactive Leaflet map.
+- Store issue records in browser Local Storage.
+- Access a responsive interface.
+
+## 📸 Application Screenshots
 
 ### Dashboard
 ![Issue Reporter Dashboard](issue-reporter-dashboard.png)
@@ -13,45 +26,43 @@ A responsive web application for reporting, tracking, and managing issues throug
 ### Reported Issues
 ![Reported Issues](issue-reporter-issues.png)
 
-## 🚀 Features
-- Report new issues with titles and descriptions.
-- Categorize issues by type.
-- Set issue priority: Low, Medium, or High.
-- Record issue locations.
-- Track issue status: Pending, In Progress, and Resolved.
-- View dashboard statistics.
-- Interactive map using Leaflet.
-- Save issue records using browser Local Storage.
+## 🛠️ Technology Stack
 
-## 🛠️ Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- Leaflet.js
-- OpenStreetMap
-- Local Storage
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Responsive interface and styling |
+| JavaScript | Application logic and interactions |
+| Leaflet.js | Interactive maps |
+| OpenStreetMap | Map data |
+| Local Storage | Browser-based data persistence |
 
-## 💻 Run Locally
-1. Download or clone this repository.
+## ⚙️ Run Locally
+
+1. Clone or download this repository.
 2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
+3. Start a local development server, such as VS Code Live Server.
+4. Open the application in your browser.
 
-For browser location features, use a local development server such as VS Code Live Server.
+A local development server is recommended for browser location features.
 
-## 📌 Project Purpose
+## 🧪 Tested Functionality
 
-This project demonstrates frontend web development skills, JavaScript functionality, data handling, and interactive dashboard design.
+- Issue submission
+- Issue status updates
+- Dashboard statistics
+- Data persistence after browser refresh
 
-## ✅ Testing
+## 🎯 Project Overview
 
-The following functionality has been tested:
-- Successfully submitted new issues.
-- Updated issue statuses.
-- Verified dashboard statistics.
-- Confirmed issue records persist after browser refresh using Local Storage.
+Issue Reporter demonstrates practical frontend development, interactive user interfaces, JavaScript-based data handling, and map integration.
 
 ## 👩‍💻 Developer
 
-**Pavani**
+**Pavani Meda**
 
 [GitHub Profile](https://github.com/pavanidev772)
+
+---
+
+*Developed as an independent software project.*
