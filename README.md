@@ -18,14 +18,11 @@ A responsive web application that helps users report, monitor, and manage issues
 \- Store issue records in browser Local Storage.\
 \- Access a responsive interface.\
 \
-\## 📸 Application Screenshots\
-\
-\### Dashboard\
-![Issue Reporter Dashboard]\(issue-reporter-dashboard.png)\
-\
-\### Reported Issues\
-![Reported Issues]\(issue-reporter-issues.png)\
-\
+## 📸 Application Screenshots
+
+![Issue Reporter Dashboard](./issue-reporter-dashboard.png)
+
+![Reported Issues](./issue-reporter-issues.png)
 \## 🛠️ Technology Stack\
 \
 \| Technology | Purpose |\
